@@ -1,0 +1,4 @@
+config.json
+_duplicates_review/
+__pycache__/
+*.pyc

@@ -1,0 +1,9 @@
+{
+  "source_dir": "/path/to/your/music",
+  "review_dir": "/path/to/your/music/_duplicates_review",
+  "recurse": true,
+  "extension_priority": [".mp3", ".m4a", ".wav"],
+  "fuzzy_threshold": 0.92,
+  "execute": false,
+  "report_path": "/path/to/your/music/_duplicates_review/duplicate_report.csv"
+}
